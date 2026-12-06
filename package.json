@@ -1,0 +1,30 @@
+{
+	"name": "proxy-analytics-demo-web",
+	"private": true,
+	"version": "0.0.0",
+	"type": "module",
+	"description": "A small demo shop whose API runs behind proxy-analytics.",
+	"packageManager": "pnpm@10.28.0",
+	"scripts": {
+		"dev": "vite",
+		"build": "tsc -p tsconfig.json && vite build",
+		"preview": "vite preview",
+		"typecheck": "tsc -p tsconfig.json",
+		"lint": "biome lint .",
+		"format": "biome format --write .",
+		"check": "biome lint . && tsc -p tsconfig.json"
+	},
+	"dependencies": {
+		"proxy-analytics": "^0.3.1",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.6.10",
+		"@types/react": "^19.3.3",
+		"@types/react-dom": "^19.3.0",
+		"@vitejs/plugin-react": "^6.3.1",
+		"typescript": "^5.9.3",
+		"vite": "^8.4.1"
+	}
+}
