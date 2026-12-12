@@ -1,3 +1,4 @@
+import { parseId } from '@proxy-analytics/protocol'
 import { definePlugin } from 'proxy-analytics'
 
 /**
@@ -47,15 +48,8 @@ const strip = (data: unknown, path: readonly Segment[]): void => {
 	}
 }
 
-/** "abc~description:s,variants[*].sku:s" → ["description", "variants[*].sku"] */
-const removedPaths = (id: string): string[] => {
-	const at = id.lastIndexOf('~')
-	if (at === -1) return []
-	return id
-		.slice(at + 1)
-		.split(',')
-		.map((entry) => entry.slice(0, entry.lastIndexOf(':')))
-}
+/** The removed paths an x-pa-filter ID names, as the protocol package reads them. */
+const removedPaths = (id: string): string[] => parseId(id)?.removed.map((field) => field.path) ?? []
 
 // Once per endpoint and filter: browsing back and forth shouldn't flood the console.
 const logged = new Set<string>()
