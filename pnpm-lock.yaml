@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       proxy-analytics:
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.5.0
+        version: 0.5.0
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -106,6 +106,10 @@ packages:
 
   '@oxc-project/types@0.160.0':
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
+
+  '@proxy-analytics/protocol@1.0.0':
+    resolution: {integrity: sha512-wTsUc2r603tOaMiNBYycvLRy2joAnuUoFEMdXuYgqJqKOob9URIqhonNi7Z4iSOvcHlUsGhRxiHb6FD/9JNutA==}
+    engines: {node: '>=20'}
 
   '@rolldown/binding-android-arm-eabi@1.3.4':
     resolution: {integrity: sha512-xCW8CkL/ualx/SbYqeG9iK87lJCZGDQ0soE+kaORJ0Bd+pHALyE4qK7BStmEAyYWLEzZ3/biSIpA6/7GDFvzIg==}
@@ -250,8 +254,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  genome@2.1.0:
-    resolution: {integrity: sha512-UfwadkEEsRuHU5kGTnAXsafs7wcS8iZALCoxzI+vFYsLpXlxa2M9bO3n8tLSillG9Upgtp61dX6V7ts7uEHYeg==}
+  genome@3.0.0:
+    resolution: {integrity: sha512-lzx+0xoUCA8StCMIrBh2SQpYDp1bC07dJp24LGuIqhHdNaM9InvnZsI8+4FWgCoP4Ie0/XQwHhsPpqv5bYuuQg==}
     engines: {node: '>=20'}
 
   lightningcss-android-arm64@1.33.0:
@@ -346,8 +350,8 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
-  proxy-analytics@0.4.0:
-    resolution: {integrity: sha512-kKqvhRo/Nw507kFomXAI8gkBz8l6AZQnbSf8BZNSq3YiQ6U3Yj7b9ZcnKIe16zSkgywj73kD33spWfQldn/67g==}
+  proxy-analytics@0.5.0:
+    resolution: {integrity: sha512-3HKmztl8POO4CtZkbUh+oYAyEC/D3vyqblQ1zevjkS73a2kUDqixHlws7+ovrOU8kF7K3+4c5I5LyV7J3TfnIA==}
     engines: {node: '>=22'}
 
   react-dom@19.3.1:
@@ -470,6 +474,10 @@ snapshots:
 
   '@oxc-project/types@0.160.0': {}
 
+  '@proxy-analytics/protocol@1.0.0':
+    dependencies:
+      genome: 3.0.0
+
   '@rolldown/binding-android-arm-eabi@1.3.4':
     optional: true
 
@@ -546,7 +554,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  genome@2.1.0: {}
+  genome@3.0.0: {}
 
   lightningcss-android-arm64@1.33.0:
     optional: true
@@ -612,9 +620,9 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  proxy-analytics@0.4.0:
+  proxy-analytics@0.5.0:
     dependencies:
-      genome: 2.1.0
+      '@proxy-analytics/protocol': 1.0.0
 
   react-dom@19.3.1(react@19.3.1):
     dependencies:

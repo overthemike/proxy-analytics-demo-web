@@ -15,7 +15,7 @@
 		"check": "biome lint . && tsc -p tsconfig.json"
 	},
 	"dependencies": {
-		"proxy-analytics": "^0.4.0",
+		"proxy-analytics": "^0.5.0",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1"
 	},
