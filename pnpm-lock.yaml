@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       proxy-analytics:
-        specifier: ^0.3.1
-        version: 0.3.1
+        specifier: ^0.4.0
+        version: 0.4.0
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -346,8 +346,8 @@ packages:
     resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
     engines: {node: ^10 || ^12 || >=14}
 
-  proxy-analytics@0.3.1:
-    resolution: {integrity: sha512-t84ZD2njzSOr+8QFm715Uwq5lCIk+qR+UTjVeukzsQcwegZ8PmamXH4BtPkUIqYKggExdbNDtq4pKbmsmTcs9Q==}
+  proxy-analytics@0.4.0:
+    resolution: {integrity: sha512-kKqvhRo/Nw507kFomXAI8gkBz8l6AZQnbSf8BZNSq3YiQ6U3Yj7b9ZcnKIe16zSkgywj73kD33spWfQldn/67g==}
     engines: {node: '>=22'}
 
   react-dom@19.3.1:
@@ -612,7 +612,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.3.0
 
-  proxy-analytics@0.3.1:
+  proxy-analytics@0.4.0:
     dependencies:
       genome: 2.1.0
 
